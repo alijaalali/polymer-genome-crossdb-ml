@@ -61,6 +61,17 @@ tests on are included directly in `data/`.
 9. `09_build_si_dataset_tables.py` -- builds full per-record reference
    tables for the two independent experimental datasets, plus a
    plain-text bibliography fragment for the original data sources.
+10. `10_build_si_ood_table.py` -- builds the complete zero-shot
+    external-transfer benchmark table, all sixteen model families and
+    both composition-overlap tiers, from the results written by script
+    04.
+11. `11_build_si_refractive_index_table.py` -- builds the full
+    per-record reference table for the independent refractive-index
+    dataset, with each polymer's best-matching training-set composition
+    cosine similarity.
+12. `12_build_si_ablation_table.py` -- builds the complete feature-group
+    ablation table, all sixteen models and all four properties, from the
+    results written by script 05.
 
 `common_protocols.py`, `metrics_full.py`, and `plot_style.py` are shared
 modules used by several of the scripts above (the model zoo and
