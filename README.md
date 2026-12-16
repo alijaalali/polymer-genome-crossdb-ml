@@ -1,0 +1,96 @@
+# Cross-database benchmarking of machine-learning polymer-property prediction against real experimental data
+
+Scripts used to build a multi-model benchmark of polymer dielectric
+constant, refractive index, band gap, and atomization energy prediction
+from composition descriptors, trained entirely on a public DFT-computed
+polymer database, and then tested -- unmodified -- against independently
+reported real experimental measurements, to check whether DFT-trained
+predictions hold up against reality. A large diagnostic and robustness
+suite accompanies the core benchmark: sensitivity analysis, attribution
+methods, uncertainty quantification, representation analysis, learning
+curves, robustness and leakage checks, bias-variance decomposition,
+hyperparameter sensitivity, a cost/accuracy frontier, an ensemble
+committee blend, a multi-task network comparison, an applicability-domain
+check, and additional data-splitting protocols.
+
+See `data/sources.md` for exactly where to obtain the raw input data
+(not redistributed here in full) and how to lay it out under `data/`.
+The processed, analysis-ready tables this pipeline actually trains and
+tests on are included directly in `data/`.
+
+## Pipeline order
+
+1. `01_composition_overlap_check.py` -- checks how much repeat-unit
+   composition overlap exists between the DFT training database and the
+   literature database used for the band-gap comparison, using a
+   cosine-similarity match on normalized elemental composition vectors.
+2. `02_build_datasets.py` -- parses the raw CIF archive and the
+   literature spreadsheet into two clean, feature-ready tables, with
+   Magpie composition descriptors computed for every entry.
+3. `03_build_independent_experimental_datasets.py` -- builds the two
+   independent, real-measured test sets (dielectric constant and
+   refractive index) with the same composition descriptors, matched
+   back against the training database for overlap bookkeeping.
+4. `04_train_benchmark.py` -- trains sixteen regressor families under
+   composition-grouped 5-fold cross-validation (in-distribution) and
+   evaluates the same trained models, unmodified, against the three
+   independent real-measured datasets (zero-shot transfer), plus a
+   composition-only vs. composition-and-structural feature ablation.
+5. `05_full_analysis_suite.py` -- the full diagnostic suite: Sobol
+   sensitivity, SHAP/permutation/LIME attribution, partial dependence,
+   bootstrap uncertainty quantification, PCA/t-SNE/UMAP representation
+   analysis, learning curves, noise-injection robustness, a leakage and
+   confounder check, subgroup and failure-mode analysis, bias-variance
+   decomposition, a hyperparameter sweep, the Pareto cost/accuracy
+   frontier, a committee ensemble blend, a multi-task network ablation,
+   a Williams/leverage applicability-domain check, Cook's-distance
+   influence cleaning, and three extra data-splitting protocols.
+6. `06_fix_source_holdout_protocol.py` -- a corrected rerun of the
+   literature-source-holdout split from script 05 after fixing a sort
+   direction bug in the rare-source selection.
+7. `07_compute_extended_raw_data.py` -- computes additional per-point
+   and per-model data used only by the figures (Taylor-diagram
+   statistics, full SHAP arrays, feature correlation matrices, per-source
+   bias calibration, an influence-cleaning refit comparison, and
+   dataset-composition counts).
+8. `08_build_all_figures.py` -- the full figure set built from the
+   results and tables saved above: the study-design schematic, parity
+   plots, the model comparison bars, attribution and SHAP plots,
+   representation plots, the Williams plot, learning curves, the Pareto
+   frontier, the Taylor diagram, and more.
+9. `09_build_si_dataset_tables.py` -- builds full per-record reference
+   tables for the two independent experimental datasets, plus a
+   plain-text bibliography fragment for the original data sources.
+
+`common_protocols.py`, `metrics_full.py`, and `plot_style.py` are shared
+modules used by several of the scripts above (the model zoo and
+splitting helpers, the full regression metric suite, and the shared
+plotting style, respectively).
+
+## Data
+
+- `data/khazana_dataset.csv` -- 1073 polymer structures, composition and
+  Magpie descriptors, and four DFT-computed target properties
+  (dielectric constant, refractive index, band gap, atomization energy).
+- `data/openpoly_dataset.csv` -- the parsed OpenPoly table, used here for
+  its real, literature-reported band-gap values.
+- `data/dielectric_independent_dataset.csv`,
+  `data/refractive_index_independent_dataset.csv` -- the two independent,
+  real experimental test sets used for the zero-shot transfer check.
+- `data/results_*.csv` -- the saved benchmark results (in-distribution
+  and out-of-distribution metrics, bootstrap confidence intervals, and
+  fit times) that the analysis and figure scripts read directly.
+- `data/sources.md` -- exactly where the raw input data came from and
+  how to re-derive every processed table above.
+
+## Environment
+
+Python 3.10+, scikit-learn, pandas, numpy, scipy, xgboost, lightgbm,
+matplotlib, shap, lime, umap-learn, SALib, rdkit, pymatgen, matminer.
+No commercial software was used.
+
+## Data and Software Availability
+
+All data and software used here are free, open, and already public;
+nothing proprietary or confidential was used or is required to
+reproduce any number, table, or figure in this repository.
