@@ -72,6 +72,13 @@ tests on are included directly in `data/`.
 12. `12_build_si_ablation_table.py` -- builds the complete feature-group
     ablation table, all sixteen models and all four properties, from the
     results written by script 05.
+13. `13_cumulative_error_plot.py` -- builds the empirical cumulative-error
+    distribution for each property's best external zero-shot model, from
+    the models saved by script 04 (pure post-processing, no retraining).
+14. `14_shap_interaction_heatmap.py` -- builds the SHAP pairwise
+    feature-interaction-value heatmap for band gap (the one property
+    whose headline attribution model, XGBoost, supports native
+    interaction decomposition).
 
 `common_protocols.py`, `metrics_full.py`, and `plot_style.py` are shared
 modules used by several of the scripts above (the model zoo and
