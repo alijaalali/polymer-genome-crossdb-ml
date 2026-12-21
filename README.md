@@ -79,6 +79,12 @@ tests on are included directly in `data/`.
     feature-interaction-value heatmap for band gap (the one property
     whose headline attribution model, XGBoost, supports native
     interaction decomposition).
+15. `15_replot_pareto_categories.py` -- replots the cost/accuracy
+    (Pareto) frontier with model-family colors and a legend (five broad
+    families instead of one entry per model), for readability.
+16. `16_sensitivity_cone_plot.py` -- a 3D cone ("corn"-spike) rendering
+    of each property's top-five Sobol total-order sensitivity indices,
+    one panel per property.
 
 `common_protocols.py`, `metrics_full.py`, and `plot_style.py` are shared
 modules used by several of the scripts above (the model zoo and
