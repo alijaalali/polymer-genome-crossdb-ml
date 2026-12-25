@@ -1,0 +1,9 @@
+property,model,mean_overlap_with_full_data_top5,min_overlap_with_full_data_top5,max_overlap_with_full_data_top5,mean_pairwise_fold_overlap,n_folds
+dielectric_total,RandomForest,4.0,3,5,3.4,5
+dielectric_total,XGBoost,2.4,0,4,2.0,5
+refractive_index,RandomForest,3.6,3,4,3.4,5
+refractive_index,XGBoost,2.4,1,4,2.0,5
+bandgap_hse06,RandomForest,3.6,2,5,2.8,5
+bandgap_hse06,XGBoost,3.4,2,4,3.0,5
+atomization_energy,RandomForest,3.4,3,4,2.8,5
+atomization_energy,XGBoost,4.0,3,5,3.7,5

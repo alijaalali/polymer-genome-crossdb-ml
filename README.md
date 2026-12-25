@@ -115,6 +115,12 @@ tests on are included directly in `data/`.
     check of the fixed-hyperparameter configuration used throughout the
     rest of the benchmark, for the single best-performing model per
     property.
+23. `23_attribution_fold_stability.py` -- fits each composition-grouped
+    cross-validation fold's own model for two representative model
+    families and compares each fold's top-5 native feature-importance
+    ranking against the full-data ranking and against every other fold,
+    reporting real fold-to-fold attribution stability rather than
+    assuming it.
 
 `common_protocols.py`, `metrics_full.py`, and `plot_style.py` are shared
 modules used by several of the scripts above (the model zoo and
