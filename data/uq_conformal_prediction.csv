@@ -1,0 +1,4 @@
+property,n_calib,n_test,nominal_coverage,empirical_coverage,interval_halfwidth
+dielectric_total,27,27,0.9,0.6666666666666666,1.2341818351745606
+refractive_index,106,106,0.9,0.8301886792452831,0.24961362838745127
+bandgap_hse06,51,51,0.9,0.9803921568627451,5.349962679545085

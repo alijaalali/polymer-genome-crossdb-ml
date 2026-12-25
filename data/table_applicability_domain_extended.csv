@@ -1,0 +1,5 @@
+property,n_features,n_train,effective_rank_full_tol,effective_rank_99pct_variance,pinv_used_for_leverage
+dielectric_total,132,1073,67,22,True
+refractive_index,132,1073,67,22,True
+bandgap_hse06,132,1073,67,22,True
+atomization_energy,132,1073,67,22,True

@@ -1,16 +1,12 @@
 """
-Core 16-model benchmark: in-distribution (Khazana, composition-grouped
-5-fold CV) and out-of-distribution zero-shot transfer to three
-independent real-measured datasets (dielectric constant, refractive
-index, band gap), plus the composition-vs-structural feature-group
-ablation on the in-distribution protocol.
-
-This fits all 16 model families end to end and can take a while to run
-for the full benchmark; it is not meant to be run on a laptop CPU.
+Core 16-model benchmark: in-distribution (Khazana, composition-
+grouped 5-fold CV) and out-of-distribution zero-shot transfer to three
+independent real-measured datasets (dielectric constant, refractive index,
+band gap), plus the composition-vs-structural feature-group ablation on the
+in-distribution protocol. Intended for batch execution given its runtime.
 """
-import json
 import os
-import sys
+import json
 import time
 import warnings
 
@@ -21,15 +17,16 @@ from sklearn.base import clone
 
 warnings.filterwarnings("ignore")
 
+import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common_protocols import build_model_zoo, get_feature_columns, group_kfold_oof_predict, cluster_bootstrap_indices
 from metrics_full import full_metrics
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = f"{BASE_DIR}/data"
-MODELS_DIR = f"{BASE_DIR}/models"
-os.makedirs(MODELS_DIR, exist_ok=True)
-N_BOOT = 200
+PAPER_DIR = BASE_DIR
+DATA_DIR = f"{PAPER_DIR}/data"
+MODELS_DIR = f"{PAPER_DIR}/models"
+N_BOOT = 2000
 RNG = np.random.default_rng(0)
 
 # (khazana_target_col, external_df_path_or_None, external_target_col, external_name)
@@ -68,7 +65,7 @@ all_id_metrics = []      # in-distribution OOF metrics, per (property, feature_g
 all_ood_metrics = []     # OOD zero-shot metrics, per (property, model, overlap_tier)
 all_id_bootstrap = []    # bootstrap CI rows
 all_ood_bootstrap = []
-fit_times = []           # for the Pareto/computational-complexity analysis later
+fit_times = []           # for Pareto/computational-complexity analysis later
 
 t_start = time.time()
 
@@ -159,7 +156,12 @@ for prop_name, cfg in PROPERTIES.items():
                        "n": int(tier_mask.sum()), "fit_time_s": dt_fit})
             all_ood_metrics.append(mm)
 
-            # row-level bootstrap (external sets lack a reliable deeper cluster variable)
+            # Row-level bootstrap for the external sets: each of the three real test sets is itself
+            # drawn from a single literature source/pipeline (confirmed against their own SI tables),
+            # so there is no deeper cluster/source variable available for these external rows and
+            # row-level resampling is the correct, honestly-documented choice here -- this differs
+            # from Khazana's own source-level cluster bootstrap above, which IS appropriate for
+            # Khazana because it spans 35 distinct literature sources with real source clustering.
             boot_rows = []
             rng_local = np.random.default_rng(1)
             n_tier = tier_mask.sum()

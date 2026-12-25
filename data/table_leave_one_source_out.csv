@@ -1,0 +1,17 @@
+property,held_out_source,n_held_out,model,MAE,R2
+dielectric_total,Huan_etal:SciDat(submitted),432,XGBoost,2.1787371123559387,-0.04497669531321824
+dielectric_total,Huan_etal:SciDat(submitted),432,RandomForest,1.9758603105568489,0.042206111583431904
+dielectric_total,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,XGBoost,1.1623554532515834,-0.02243773389455095
+dielectric_total,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,RandomForest,1.0420468812542747,0.07831323367107734
+refractive_index,Huan_etal:SciDat(submitted),432,XGBoost,0.08608933958856363,0.1319589689352686
+refractive_index,Huan_etal:SciDat(submitted),432,RandomForest,0.0763060076649564,0.29019147452174376
+refractive_index,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,XGBoost,0.15353313091319265,0.22544558201742537
+refractive_index,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,RandomForest,0.14996854061223894,0.22981947475260156
+bandgap_hse06,Huan_etal:SciDat(submitted),432,XGBoost,0.9099690149218946,0.0949723336630286
+bandgap_hse06,Huan_etal:SciDat(submitted),432,RandomForest,0.8595021798741748,0.22728366895415308
+bandgap_hse06,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,XGBoost,0.7748090119926023,0.30298686022039634
+bandgap_hse06,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,RandomForest,0.7710060835560679,0.33962847810249175
+atomization_energy,Huan_etal:SciDat(submitted),432,XGBoost,0.23908249479541077,0.2194451690817526
+atomization_energy,Huan_etal:SciDat(submitted),432,RandomForest,0.1901583235496382,0.4688641122325833
+atomization_energy,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,XGBoost,0.23823828204195266,-0.10882716432272699
+atomization_energy,Mannodi-Kanakkithodi_etal:SciRep.inpress(2016),284,RandomForest,0.21745060936639105,0.1076669813330089

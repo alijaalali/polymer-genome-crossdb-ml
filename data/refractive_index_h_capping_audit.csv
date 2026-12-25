@@ -1,0 +1,265 @@
+idx,polymer_name,smiles_endcapped,naive_formula_h_capped,corrected_formula_repeat_unit,h_atoms_removed
+1,Poly(hexafluoropropylene oxide),OC(F)(F)[C@H](F)C(F)(F)F,C3H2F6O,C3F6O1,2
+2,Poly(tetrafluoroethylene-co-hexafluoropropylene),C(C(C(C(F)C(F)(F)F)(F)F)(F)F)(F)F,C5H2F10,C5F10,2
+3,Poly (pentadecafluorooctyl acrylate),C(CC)(O)OCC(C(C(C(C(C(C(CF)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,C12H11F15O2,C12F15H9O2,2
+4,Poly(tetrafluoro-3-(heptafluoropropoxy)propyl acrylate),C(=O)(C[CH2])OC(C(COC(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F,C9H6F11O3,C9F11H4O3,2
+5,Poly(tetrafluoro-3-(pentafluoroethoxy)propyl acrylate),C(=O)(CC)OC(C(COC(C(F)(F)F)(F)F)(F)F)(F)F,C8H7F9O3,C8F9H5O3,2
+6,Poly(tetrafluoroethylene),C(C(F)F)(F)F,C2H2F4,C2F4,2
+7,Poly(undecafluorohexyl acrylate),C(=O)(CC)OC(C(C(C(C(CF)(F)F)(F)F)(F)F)(F)F)(F)F,C9H7F11O2,C9F11H5O2,2
+8,Poly(nonafluoropentyl acrylate),C(=O)(CC)OC(C(C(C(CF)(F)F)(F)F)(F)F)(F)F,C8H7F9O2,C8F9H5O2,2
+9,Poly(tetrafluoro-3-(trifIuoromethoxy)propyl acrylate),CCC(=O)OCC(F)(C(F)(F)OC(F)(F)F)F,C7H7F7O3,C7F7H5O3,2
+10,Poly(pentafluorovinyl propionate),C(=O)(CC)OC(C(CF)(F)F)(F)F,C6H7F5O2,C6F5H5O2,2
+11,Poly(heptafluorobutyl acrylate),C(=O)(CC)OC(C(C(CF)(F)F)(F)F)(F)F,C7H7F7O2,C7F7H5O2,2
+12,Poly(trifluorovinyl acetate),C(C(OC(=O)C)F)(F)F,C4H5F3O2,C4F3H3O2,2
+13,Poly(octafluoropentyl acrylate),C(=O)(CC)OC(C(C(C(C)(F)F)(F)F)(F)F)(F)F,C8H8F8O2,C8F8H6O2,2
+14,"Poly(methyl 3,3,3-trifluoropropyl siloxane)",[SiH](O)(CCC(F)(F)F)C,C4H9F3OSi,C4F3H7O1Si1,2
+15,Poly(chlorotrifluoroethylene),C(C(F)Cl)(F)F,C2H2ClF3,C2Cl1F3,2
+16,Poly(2-(heptafluorobutoxy)ethyl acrylate),C(=O)(CC)OCCOC(C(C(CF)(F)F)(F)F)(F)F,C9H11F7O3,C9F7H9O3,2
+17,"Poly(2,2,3,4,4,4-hexafluorobutyl acrylate)",C(=O)(CC)OCC(C(C(F)(F)F)F)(F)F,C7H8F6O2,C7F6H6O2,2
+18,Poly(methyl hydro siloxane),C[SiH2]O,CH6OSi,C1H4O1Si1,2
+19,"Poly(methacrylic acid), sodium salt",C(=O)(C(C)C)O,C4H8O2,C4H6O2,2
+20,Poly(dimethyl siloxane),[SiH](O)(C)C,C2H8OSi,C2H6O1Si1,2
+21,Poly(trifluoroethyl acrylate),C(=O)(CC)OC(CF)(F)F,C5H7F3O2,C5F3H5O2,2
+22,"Poly(2,2,2-trifluoroethyl acrylate)",C(=O)(CC)OCC(F)(F)F,C5H7F3O2,C5F3H5O2,2
+23,"Poly(2-(1,1,2,2-tetrafluoroethoxy)ethyl acrylate",C(=O)(CC)OCCOC(C(F)F)(F)F,C7H10F4O3,C7F4H8O3,2
+24,Poly(trifIuoroisopropyl methacrylate),C(=O)(CC)OC(C(F)F)(C)F,C6H9F3O2,C6F3H7O2,2
+25,"Poly (2,2,2-trifluoro-1 -methylethyl methacrylate)",C(=O)(CC)OC(C(F)(F)F)C,C6H9F3O2,C6F3H7O2,2
+26,Poly(2-trifluoroethoxyethyl acrylate),C(=O)(CC)OCCOC(CF)(F)F,C7H11F3O3,C7F3H9O3,2
+27,Poly(vinylidene fluoride),C(C)(F)F,C2H4F2,C2F2H2,2
+28,"Poly(2,2,3,3-tetrafluoropropyl methacrylate)",C(=O)(CC)OCC(C(F)F)(F)F,C6H8F4O2,C6F4H6O2,2
+29,Poly(methyl hexyl siloxane),[SiH](O)(CCCCCC)C,C7H18OSi,C7H16O1Si1,2
+30,Poly(methyl octadecyl siloxane),[SiH](O)(CCCCCCCCCCCCCCCCCC)C,C19H42OSi,C19H40O1Si1,2
+31,Poly(vinyl isobutyl ether),O(CC(C)C)CC,C6H14O,C6H12O1,2
+32,Poly[oxy(methyl n-hexadecylsilylene)],[SiH](CCCCCCCCCCCCCCCC)(C)O,C17H38OSi,C17H36O1Si1,2
+33,Poly(ethylene oxide),C(C)O,C2H6O,C2H4O1,2
+34,Poly(vinyl ethyl ester),O(C(=O)C)CC,C4H8O2,C4H6O2,2
+35,Poly(methyl tetradecyl siloxane),[SiH](O)(CCCCCCCCCCCCCC)C,C15H34OSi,C15H32O1Si1,2
+36,Poly(ethylene glycol mono-methyl ether),C(CO)OC,C3H8O2,C3H6O2,2
+37,Poly(oxyethylene),C(CO)O,C2H6O2,C2H4O2,2
+38,Poly(vinyl butyl ether),O(CCCC)CC,C6H14O,C6H12O1,2
+39,Poly(propylene oxide),CC(C)O,C3H8O,C3H6O1,2
+40,Poly(3-butoxypropylene oxide),CC(COCCCC)O,C7H16O2,C7H14O2,2
+41,Poly(methyl vinyl ether),O(CC)C,C3H8O,C3H6O1,2
+42,Poly(vinyl pentyl ether),O(CCCCC)CC,C7H16O,C7H14O1,2
+43,Poly(3-hexoxypropylene oxide),CC(COCCCCCC)O,C9H20O2,C9H18O2,2
+44,Poly(hexyl vinyl ether),O(CC)CCCCCC,C8H18O,C8H16O1,2
+45,Poly(4-fluoro-2-trifluoromethylstyrene),CCc1c(cc(cc1)F)C(F)(F)F,C9H8F4,C9F4H6,2
+46,Poly(octyl vinyl ether),O(CC)CCCCCCCC,C10H22O,C10H20O1,2
+47,Poly(vinyl n-octyl acrylate),CCC(=O)OC(CCCCCCC)CC,C13H26O2,C13H24O2,2
+48,Poly(vinyl 2-ethylhexyl ether),O(CC(CCCC)CC)CC,C10H22O,C10H20O1,2
+49,Poly(vinyl decyl ether),O(CCCCCCCCCC)CC,C12H26O,C12H24O1,2
+50,Poly(2-methoxyethyl acrylate),C(=O)(CC)OCCOC,C6H12O3,C6H10O3,2
+51,Poly(3-methoxypropylene oxide),CC(COC)O,C4H10O2,C4H8O2,2
+52,Poly(4-methyl-1-pentene),CCCC(C)C,C6H14,C6H12,2
+53,Poly(acryloxypropyl methyl siloxane),[SiH](O)(C)CCCOC(=O)C=C,C7H14O3Si,C7H12O3Si1,2
+54,Poly(ethyl vinyl ether),CCOCC,C4H10O,C4H8O1,2
+55,Poly(t-butyl methacrylate),C(=O)(C(C)C)OC(C)(C)C,C8H16O2,C8H14O2,2
+56,Poly(vinyl dodecyl ether),O(CCCCCCCCCCCC)CC,C14H30O,C14H28O1,2
+57,Poly(3-ethoxypropyl acrylate),C(=O)(CC)OCCCOCC,C8H16O3,C8H14O3,2
+58,Poly(vinyl propionate),C(=O)(CC)OCC,C5H10O2,C5H8O2,2
+59,Polyoxyoctamethylene,C(CCCCCCC)O,C8H18O,C8H16O1,2
+61,Poly(1-octadecene),CCCCCCCCCCCCCCCCCC,C18H38,C18H36,2
+62,Poly(2-ethoxyethyl acrylate),C(=O)(CC)OCCOCC,C7H14O3,C7H12O3,2
+63,Poly(3-methoxypropyl acrylate),C(=O)(CC)OCCCOC,C7H14O3,C7H12O3,2
+64,Poly(isopropyl acrylate),C(=O)(CC)OC(C)C,C6H12O2,C6H10O2,2
+65,Poly(1-decene),CCCCCCCCCC,C10H22,C10H20,2
+66,Poly(propylene),CCC,C3H8,C3H6,2
+67,Poly(dodecyl methacrylate),C(=O)(C(C)C)OCCCCCCCCCCCC,C16H32O2,C16H30O2,2
+68,Poly(vinyl sec-butyl ether) (isotactic),O(C(CC)C)CC,C6H14O,C6H12O1,2
+69,Poly(oxyethyleneoxysuccinoyl) (poly(ethylene succinate)),C(=O)(CCC=O)OCCO,C6H10O4,C6H8O4,2
+70,Poly(tetradecyl acrylate),C(=O)(CC)OCCCCCCCCCCCCCC,C17H34O2,C17H32O2,2
+71,Poly(tetradecyl methacrylate),C(=O)(C(C)C)OCCCCCCCCCCCCCC,C18H36O2,C18H34O2,2
+72,Poly(hexadecyl acrylate),C(=O)(CC)OCCCCCCCCCCCCCCCC,C19H38O2,C19H36O2,2
+73,Poly(hexadecyl methacrylate),C(=O)(C(C)C)OCCCCCCCCCCCCCCCC,C20H40O2,C20H38O2,2
+74,Poly(vinyl formate),C(OC=O)C,C3H6O2,C3H4O2,2
+75,Ethylene/vinyl acetate copolymer-40% vinyl acetate,CCCCOC(=O)C,C6H12O2,C6H10O2,2
+76,Poly(ethylene),CC,C2H6,C2H4,2
+77,Poly(2-fluoroethyl methacrylate),C(=O)(C(C)C)OCCF,C6H11FO2,C6F1H9O2,2
+78,Poly(octyl methyl silane),[SiH2](C)CCCCCCCC,C9H22Si,C9H20Si1,2
+79,Poly(methyl acrylate),C(=O)(OC)CC,C4H8O2,C4H6O2,2
+80,Poly(dicyanopropyl siloxane),[SiH](CCCC#N)(CCCC#N)O,C8H14N2OSi,C8H12N2O1Si1,2
+81,Poly(dimethylsiloxane-co-alpha-methyl styrene),c1ccccc1C(C[SiH](O[Si](C)(C)C)C)C,C13H24OSi2,C13H22O1Si2,2
+82,Poly(ethylene-co-propylene) (EPR-rubber),CC(CC)C,C5H12,C5H10,2
+83,Poly(isobutyl methacrylate),C(=O)(C(C)C)OCC(C)C,C8H16O2,C8H14O2,2
+84,Poly(oxymethylene),CO,CH4O,C1H2O1,2
+85,Poly(sec-butyl methacrylate),C(=O)(C(C)C)OC(CC)C,C8H16O2,C8H14O2,2
+86,Poly(hexyl methacrylate),C(=O)(C(C)C)OCCCCCC,C10H20O2,C10H18O2,2
+87,Poly(butyl methacrylate),C(=O)(CC)OCCCC,C7H14O2,C7H12O2,2
+88,Poly(ethylidene dimethacrylate),C(C)(OC(=O)C(=C)C)OC(=O)CC,C9H14O4,C9H12O4,2
+89,Poly(2-ethoxyethyl methacrylate),C(=O)(C(C)C)OCCOCC,C8H16O3,C8H14O3,2
+90,Poly(ethylene maleate),C(=O)(C(CC(=O)O)CC)O,C6H10O4,C6H8O4,2
+91,Poly(propyl methacrylate),C(=O)(C(C)C)OCCC,C7H14O2,C7H12O2,2
+92,"Poly(3,3,5-trimethylcyclohexyl methacrylate)",C(=O)(C(C)C)OC1CC(CC(C1)C)(C)C,C13H24O2,C13H22O2,2
+93,Poly(ethyl methacrylate),C(=O)(C(C)C)OCC,C6H12O2,C6H10O2,2
+94,Poly(vinyl butyral),C1(OC(OC(C1)CC)CCC)C,C10H20O2,C10H18O2,2
+95,Poly(2-nitro-2-methylpropyl methacrylate),C(=O)(C(C)C)OCC(C)(C)[N+](=O)[O-],C8H15NO4,C8H13N1O4,2
+96,Poly(dimethylsiloxane-co-diphenylsiloxane),c1ccccc1[Si](O[Si](O[Si](c1ccccc1)(O)c1ccccc1)(C)C)(O)c1ccccc1,C26H28O4Si3,C26H26O4Si3,2
+97,"Poly(1,1-diethylpropyl methacrylate)",C(=O)(C(C)C)OC(CC)(CC)CC,C11H22O2,C11H20O2,2
+98,Poly(methyl methacrylate),C(=O)(C(C)C)OC,C5H10O2,C5H8O2,2
+99,"Poly(2-decyl-1,3-butadiene)",C=C(CC)CCCCCCCCCC,C14H28,C14H26,2
+100,"Poly(2-decyl-1,4-butadiene)",C(CC)C(=C)CCCCCCCCC,C14H28,C14H26,2
+101,Poly(mercaptopropyl methyl siloxane),[Si@@H](O[SiH3])(C)CCCS,C4H14OSSi2,C4H12O1S1Si2,2
+102,Poly(ethyl glycolate methacrylate),C(=O)(COC(=O)C(C)C)OCC,C8H14O4,C8H12O4,2
+103,Poly(3-methylcyclohexyl methacrylate),C(=O)(C(C)C)OC1CC(CCC1)C,C11H20O2,C11H18O2,2
+104,Poly(cyclohexyl alpha-ethoxyacrylate),CC(C(=O)OC1CCCCC1)OCC,C11H20O3,C11H18O3,2
+105,Poly(1-butene),CCCC,C4H10,C4H8,2
+106,Poly(4-methylcyclohexyl methacrylate),C(=O)(C(C)C)OC1CCC(CC1)C,C11H20O2,C11H18O2,2
+107,Poly(decamethylene glycol dimethacrylate),C(OCOCOCOCOCOCOCOCOCOC(=O)C(C)C)OC(=O)C(=C)C,C18H32O13,C18H30O13,2
+108,"Poly (1,2-butadiene)",CCC=C,C4H8,C4H6,2
+109,Poly(2-bromo-4-trifluoromethyl styrene),CCc1c(cc(cc1)C(F)(F)F)Br,C9H8BrF3,Br1C9F3H6,2
+110,"Poly(2-heptyl-1,3-butadiene)",C=C(CC)CCCCCCC,C11H22,C11H20,2
+111,"Poly(2-heptyl-1,4-butadiene)",CCCC(=C)CCCCCC,C11H22,C11H20,2
+112,Poly(sec-butyl alpha-chloroacrylate),C(=O)(C(C)Cl)OC(CC)C,C7H13ClO2,C7Cl1H11O2,2
+113,Poly(vinyl formal),C1COCOC1C,C5H10O2,C5H8O2,2
+114,Poly(vinyl methyl ketone),C(=O)(C)CC,C4H8O,C4H6O1,2
+115,"Poly(2-isopropyl-1,4-butadiene)",C/C(=C/C)/C(C)C,C7H14,C7H12,2
+116,Poly(ethyl alpha-chloroacrylate),C(=O)(C(C)Cl)OCC,C5H9ClO2,C5Cl1H7O2,2
+117,"Poly(2-isopropyl-1,3-butadiene)",C=C(CC)C(C)C,C7H14,C7H12,2
+118,Poly(2-methylcyclohexyl methacrylate),C(=O)(C([CH])C)OC1C(CCCC1)C,C11H18O2,C11H16O2,2
+119,"Poly(1,1-dimethylethylene)",C(C)(C)C,C4H10,C4H8,2
+120,"Poly(2-tert-butyl-1,3-butadiene)",C=C(CC)C(C)(C)C,C8H16,C8H14,2
+121,Poly(bornyl methacrylate),C(=O)(C(C)C)OC1CC2CCC1(C2(C)C)C,C14H24O2,C14H22O2,2
+122,"Poly(2-t-butyl-1,4-butadiene)",C/C(=C/C)/C(C)(C)C,C8H16,C8H14,2
+123,Poly(ethylene glycol dimethacrylate),C(=O)(OCCOC(=O)C(=C)C)C(=C)C,C10H14O4,C10H12O4,2
+124,Poly(cyclohexyl methacrylate),C(=O)(C(C)C)OC1CCCCC1,C10H18O2,C10H16O2,2
+125,"Poly(cyclohexanediol-1,4-dimethacrylate)",C1(CCC(CC1)(/C=C(/C(=O)O)\C)O)(O)CC(C(=O)O)C,C14H22O6,C14H20O6,2
+126,Poly(acrylic acid),C(=O)(CC)O,C3H6O2,C3H4O2,2
+127,Gutta percha b,C/C(=C/CC/C(=C/C)/C)/C,C10H18,C10H16,2
+128,Poly(tetrahydrofurfuryl methacrylate),C(=O)(C(C)C)OCC1CCCO1,C9H16O3,C9H14O3,2
+129,Natural rubber,C/C(=C/C)/C,C5H10,C5H8,2
+130,Polyacetal,CC(OCC)OCC,C6H14O2,C6H12O2,2
+131,Shellac,C1(CCC2C31CC(C2(C)C)C(=CC3CC(=O)CCCCCCCCC(O)CCCCCCO)C(=O)O)C,C32H54O5,C32H52O5,2
+132,Poly(1-methylcyclohexyl methacrylate),C(=O)(C(C)C)OC1(CCCCC1)C,C11H20O2,C11H18O2,2
+133,Poly(2-hydroxyethyl methacrylate),C(=O)(C(C)C)OCCO,C6H12O3,C6H10O3,2
+134,Poly(vinyl methacrylate),CC(C)C(=O)OC=C,C6H10O2,C6H8O2,2
+135,Poly(vinyl chloroacetate),C(=O)(CCl)OCC,C4H7ClO2,C4Cl1H5O2,2
+136,Poly(N-butyl methacrylamide),C(=O)(C(C)C)NCCCC,C8H17NO,C8H15N1O1,2
+137,Terpene resin,C1CC(CC=C1C)C(C)C,C10H18,C10H16,2
+138,Poly(2-chloroethyl methacrylate),C(=O)(C(C)C)OCCCl,C6H11ClO2,C6Cl1H9O2,2
+139,Poly(methyl alpha-chloroacrylate),C(=O)(C(C)Cl)OC,C4H7ClO2,C4Cl1H5O2,2
+140,Poly(2-diethylaminoethyl methacrylate),C(=O)(C(C)C)OCCN(CC)CC,C10H21NO2,C10H19N1O2,2
+141,Poly(2-chlorocyclohexyl methacrylate),C(=O)(C(C)C)OC1C(CCCC1)Cl,C10H17ClO2,C10Cl1H15O2,2
+142,Poly(acrylonitrile),C(#N)CC,C3H5N,C3H3N1,2
+143,Poly(allyl methacrylate),C(=O)(C(=C)C)OCCC,C7H12O2,C7H10O2,2
+144,Poly(butadiene-co-acrylonitrile),C(#N)C(C)C/C=C/C,C7H11N,C7H9N1,2
+145,Poly(methacrylonitrile),C(#N)C(C)C,C4H7N,C4H5N1,2
+146,Poly(methyl isopropenyl ketone),C(=O)(C(C)C)C,C5H10O,C5H8O1,2
+147,Poly((N-2-methoxyethyl)methacrylamide),C(=O)(C(C)C)NCCOC,C7H15NO2,C7H13N1O2,2
+148,"Poly(2,3-dimethylbutadiene) [methyl rubber]",C/C(=C(/CC/C(=C(/C)\C)/C)\C)/C,C12H22,C12H20,2
+149,"Poly(ω-dodecanamide), Nylon 12",C(=O)CCCCCCCCCCCN,C12H25NO,C12H23N1O1,2
+150,"Poly(1,3-dichloropropyl methacrylate)",C(=O)(C(C)C)OC(CCCl)Cl,C7H12Cl2O2,C7Cl2H10O2,2
+151,Poly(2-chloro-1-(chloromethyl)ethyl methacrylate),C(=O)(C(C)C)OC(CCl)CCl,C7H12Cl2O2,C7Cl2H10O2,2
+152,Poly(acrolein),C(=O)C=C,C3H4O,C3H2O1,2
+153,Poly(N-methyl-methacrylamide),C(=O)(C(C)C)NC,C5H11NO,C5H9N1O1,2
+154,Nylon 6 [Poly(caprolactam)],NCCCCCC=O,C6H13NO,C6H11N1O1,2
+155,Poly(1-vinyl-2-pyrrolidone),N1(C(=O)CCC1)CC,C6H11NO,C6H9N1O1,2
+156,Poly(hexamethylene sebacamide),NCCCCCCNC(=O)CCCCCCCCC(=O)NCCCCCCNC(=O),C23H46N4O3,C23H44N4O3,2
+157,"Poly(iminoadipoyliminohexamethylene) (nylon 6,6)",C(=O)CCCCC(=O)NCCCCCCN,C12H24N2O2,C12H22N2O2,2
+158,Poly(N-methylmaleimide-alt-isobutene),CC(C1C(=O)N(C(=O)C1)C)(C)C,C9H15NO2,C9H13N1O2,2
+159,Poly(cyclohexyl alpha-chloroacrylate),C(=O)(C(C)Cl)OC1CCCCC1,C9H15ClO2,C9Cl1H13O2,2
+160,Poly(2-chloroethyl alpha-chloroacrylate),C(=O)(C(C)Cl)OCCCl,C5H8Cl2O2,C5Cl2H6O2,2
+161,Poly(methyl phenyl siloxane),[SiH](O)(c1ccccc1)C,C7H10OSi,C7H8O1Si1,2
+162,Poly(butadiene-co-styrene),C/C=C/CCCc1ccccc1,C12H16,C12H14,2
+163,Poly(2-aminoethyl methacrylate),C(=O)(C(C)C)OCCN,C6H13NO2,C6H11N1O2,2
+164,Poly(furfuryl methacrylate),C(=O)(C(C)C)OCc1ccco1,C9H12O3,C9H10O3,2
+165,Poly(butylmercaptyl methacrylate),CC(C(=O)OCCCCS)C,C8H16O2S,C8H14O2S1,2
+166,Poly(vinyl chloride),C(C)Cl,C2H5Cl,C2Cl1H3,2
+167,Poly(1-phenyl-n-amyl methacrylate),C(=O)(C(C)C)OC(CCCC)c1ccccc1,C15H22O2,C15H20O2,2
+169,Poly(sec-butyl alpha-bromoacrylate),C(=O)(C(C)Br)OC(CC)C,C7H13BrO2,Br1C7H11O2,2
+170,Poly(2-bromoethyl methacrylate),C(=O)(C(C)C)OCCBr,C6H11BrO2,Br1C6H9O2,2
+171,Poly(dihydroabietic acid),C(=O)([C@@]1(C)[C@H]2[C@@]([C@H]3CCC(C(C)C)CC3=CC2)(CCC1)C)O,C20H32O2,C20H30O2,2
+172,Poly(abietic acid),C(=O)([C@@]1(C)[C@H]2[C@@]([C@H]3CCC(=CC3=CC2)C(C)C)(CCC1)C)O,C20H30O2,C20H28O2,2
+173,Poly(ethylmercaptyl methacrylate),CC(C(=O)OCCS)C,C6H12O2S,C6H10O2S1,2
+174,Poly(N-allyl methacrylamide),C(=O)(CC)NCC,C5H11NO,C5H9N1O1,2
+175,Poly(1-phenylethyl methacrylate),C(=O)(C(C)C)OC(C)c1ccccc1,C12H16O2,C12H14O2,2
+176,Poly(2-vinyltetrahydrofuran),O1C(CCC1)CC,C6H12O,C6H10O1,2
+177,Poly(methyl m-chlorophenylethyl siloxane),[SiH](O)(CCc1cc(ccc1)Cl)C,C9H13ClOSi,C9Cl1H11O1Si1,2
+178,Poly(vinylfuran),o1c(ccc1)CC,C6H8O,C6H6O1,2
+179,Poly[oxy(methyl m-chlorophenylethylsilylene)],[SiH](C(C)c1cc(ccc1)Cl)(C)O,C9H13ClOSi,C9Cl1H11O1Si1,2
+182,Poly(p-methoxybenzyl methacrylate),C(=O)(C(C)C)OCc1ccc(cc1)OC,C12H16O3,C12H14O3,2
+183,Poly(p-isopropyl styrene),CCc1ccc(cc1)C(C)C,C11H16,C11H14,2
+184,"Poly(p,p-xylylenyl dimethacrylate)",c1(ccc(cc1)COC(=O)C(C)C)COC(=O)C(C)C,C16H22O4,C16H20O4,2
+185,Poly(cyclohexyl methyl silane),[SiH2](C)C1CCCCC1,C7H16Si,C7H14Si1,2
+186,Poly(1-phenylallyl methacrylate),C(=O)(CC)OC(C)c1ccccc1,C11H14O2,C11H12O2,2
+187,Poly(p-cyclohexylphenyl methacrylate),C(=O)(C(C)C)Oc1ccc(cc1)C1CCCCC1,C16H22O2,C16H20O2,2
+188,Poly(chloroprene),C(=C\C)(\Cl)/C,C4H7Cl,C4Cl1H5,2
+189,Poly(2-phenylethyl methacrylate),C(=O)(C(C)C)OCCc1ccccc1,C12H16O2,C12H14O2,2
+190,Poly(methyl m-chlorophenyl siloxane),[SiH](O[SiH3])(c1cccc(c1)Cl)C,C7H11ClOSi2,C7Cl1H9O1Si2,2
+191,"Poly [4,4-heptane bis(4-phenyl)carbonate]",OC(=O)OCCCCCCCOc1ccc(cc1)c1ccc(cc1)OCCCCCCCOC(=O)O,C28H38O8,C28H36O8,2
+192,"Poly(oxycarbonyloxy-1,4-phenylene-1-propylbutylidene-1,4-phenylene)",c1(c(cccc1)C(CCC)CCC)c1ccc(cc1)OC(=O)O,C20H24O3,C20H22O3,2
+193,Poly(1-(o-chlorophenyl)ethyl methacrylate),C(=O)(C(C)C)OC(C)c1c(cccc1)Cl,C12H15ClO2,C12Cl1H13O2,2
+194,Poly(styrene-co-maleic anhydride),CC(C1C(=O)OC(=O)C1)c1ccccc1,C12H12O3,C12H10O3,2
+195,Styrene/maleic anhydride copolymer,C1(=O)OC(=O)CC1CCc1ccccc1,C12H12O3,C12H10O3,2
+196,Poly(1-phenylcyclohexyl methacrylate),C(=O)(C(C)C)OC1(CCCCC1)c1ccccc1,C16H22O2,C16H20O2,2
+197,"Poly(2,2,2'-trimethylhexamethylene terephthalamide)",C(=O)c1ccc(cc1)C(=O)NCC(CC(CCN)C)(C)C,C17H26N2O2,C17H24N2O2,2
+198,Poly(methyl α-bromoacrylate),C(=O)(C(C)Br)OC,C4H7BrO2,Br1C4H5O2,2
+199,"Poly(oxycarbonyloxy-1,4-phenylene-1,3-dimethylbutylidene-1,4-phenylene)",c1(c(cccc1)C(CC(C)C)C)c1ccc(cc1)OC(=O)O,C19H22O3,C19H20O3,2
+200,Poly(benzyl methacrylate),C(=O)(C(C)C)OCc1ccccc1,C11H14O2,C11H12O2,2
+201,Poly(2-(phenylsulfonyl)ethyl methacrylate),C(=O)(C(C)C)OCCS(=O)(=O)c1ccccc1,C12H16O4S,C12H14O4S1,2
+202,Poly(m-cresyl methacrylate),c1(cc(ccc1)C)OC(=O)C(C)C,C11H14O2,C11H12O2,2
+203,"Poly(oxycarbonyloxy-1,4-phenyleneisobutylidene-1,4-phenylene)",c1(c(cccc1)CC(C)C)c1ccc(cc1)OC=O,C17H18O2,C17H16O2,2
+204,"Poly[1,1-(2-methyl propane) bis(4-phenyl)carbonate]",O(C(=O)Oc1ccccc1)c1ccc(cc1)C(C(C)C)c1cccc(OC(=O)Oc2ccccc2)c1,C30H26O6,C30H24O6,2
+205,Poly(o-methoxyphenol methacrylate),c1(c(cccc1)OC)OC(=O)C(C)C,C11H14O3,C11H12O3,2
+206,Poly(phenyl methacrylate),C(=O)(C(C)C)Oc1ccccc1,C10H12O2,C10H10O2,2
+207,Poly(o-cresyl methacrylate),c1(c(cccc1)C)OC(=O)C(C)C,C11H14O2,C11H12O2,2
+208,Poly(diallyl phthalate),C(=O)(c1c(C(=O)OCCC)cccc1)OCCC,C14H18O4,C14H16O4,2
+209,"Poly(2,3-dibromopropyl methacrylate)",C(=O)(C(C)C)OCC(CBr)Br,C7H12Br2O2,Br2C7H10O2,2
+210,"Poly(oxycarbonyloxy-1,4-phenylene-1-methyl-butylidene-1,4-phylene)",c1(c(cccc1)C(CCC)C)c1ccc(cc1)OC(=O)O,C18H20O3,C18H18O3,2
+211,"Poly(2,6-dimethyl-p-phenylene oxide)",c1c(c(c(cc1)C)O)C,C8H10O,C8H8O1,2
+212,Poly(ethylene terephthalate),C(=O)(c1ccc(C(=O)O)cc1)OCC,C10H10O4,C10H8O4,2
+213,Poly(vinyl benzoate),C(=O)(c1ccccc1)OCC,C9H10O2,C9H8O2,2
+214,Poly(4-methylstyrene),CCc1ccc(cc1)C,C9H12,C9H10,2
+215,"Poly(oxycarbonyloxy-1,4-phenylenebutylidene-1,4-phenylene)",c1(c(cccc1)CCCC)c1ccc(cc1)OC=O,C17H18O2,C17H16O2,2
+216,"Poly(1,2-diphenylethyl methacrylate)",C(=O)(C(C)C)OC(Cc1ccccc1)c1ccccc1,C18H20O2,C18H18O2,2
+217,Poly(o-chlorobenzyl methacrylate),C(=O)(C(C)C)OCc1c(cccc1)Cl,C11H13ClO2,C11Cl1H11O2,2
+218,Poly(Bisphenol B carbonate),c1cc(ccc1O)C(C)(CC)c1ccc(cc1)OC=O,C17H18O3,C17H16O3,2
+219,Poly(oxypentaerythritoloxyphthaloyl),C(=O)c1c(C=O)c(c(cc1)O)OCC(CO)(CO)CO,C13H16O7,C13H14O7,2
+220,Poly(m-nitrobenzyl methacrylate),C(=O)(C(C)C)OCc1cc(ccc1)[N+](=O)[O-],C11H13NO4,C11H11N1O4,2
+221,Poly(2-methoxystyrene),CCc1c(cccc1)OC,C9H12O,C9H10O1,2
+222,"Poly(oxycarbonyloxy-1,4-phenyleneisopropylidene-1,4-phenylene)",c1(ccccc1)C(C)(C)c1ccc(cc1)OC(=O)O,C16H16O3,C16H14O3,2
+223,Poly(N-(2-phenylethyl)methacrylamide),C(=O)(C(C)C)NCCc1ccccc1,C12H17NO,C12H15N1O1,2
+224,Bisphenol-A polycarbonate,c1cc(ccc1O)C(C)(C)c1ccc(cc1)OC=O,C16H16O3,C16H14O3,2
+225,"Poly(Bisphenol A carbonate), PC",Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)O,C16H16O4,C16H14O4,2
+226,Poly(4-methoxy-2-methylstyrene),CCc1c(cc(cc1)OC)C,C10H14O,C10H12O1,2
+227,Poly(2-methylstyrene),CCc1c(cccc1)C,C9H12,C9H10,2
+228,Polystyrene,CCc1ccccc1,C8H10,C8H8,2
+229,"Poly(oxycarbonyloxy-1,4-phenylenecyclohexylidene-1,4-phenylene)",c1(ccccc1)C1(CCCCC1)c1ccc(cc1)OC(=O)O,C19H20O3,C19H18O3,2
+230,Poly(diphenylmethyl methacrylate),C(=O)(C(C)C)OC(c1ccccc1)c1ccccc1,C17H18O2,C17H16O2,2
+231,"Poly(oxycarbonyloxy-1,4-phenyleneethylidene-1,4-phenylene)",c1(ccccc1)C(C)c1ccc(cc1)OC(=O)O,C15H14O3,C15H12O3,2
+232,"Poly(2,5-dimethyl-1,4-phenylene ethylene)",C(C)c1cc(ccc1C)C,C10H14,C10H12,2
+233,Poly(4-bromophenyl methacrylate),C(=O)(C(C)C)Oc1ccc(cc1)Br,C10H11BrO2,Br1C10H9O2,2
+234,Poly(propylene sulfide),CCCS,C3H8S,C3H6S1,2
+235,Poly(N-benzyl methacrylamide),C(=O)(C(C)C)NCc1ccccc1,C11H15NO,C11H13N1O1,2
+236,Poly(4-methoxystyrene),CCc1ccc(cc1)OC,C9H12O,C9H10O1,2
+237,"Poly(2,6,3',5'-tetrachloro bisphenol A carbonate)",Oc1cc(c(c(c1)Cl)C(C)(C)c1cc(c(c(c1)Cl)OC(=O)O)Cl)Cl,C16H12Cl4O4,C16Cl4H10O4,2
+238,Hard Rubber (32% S),C=C(C)C(CC)SC(C(=C)C)CC,C12H22S,C12H20S1,2
+239,Poly(vinylidene chloride),C(=C)(Cl)Cl,C2H2Cl2,C2Cl2,2
+240,Poly(o-chlorodiphenylmethyl methacrylate),C(=O)(C(=C)C)OC(c1c(cccc1)Cl)c1ccccc1,C17H15ClO2,C17Cl1H13O2,2
+241,"Poly(oxycarbonyloxy-1,4-(2,6-dichloro )phenylene-isopropylidene-1,4-(2,6-dichloro)phenylene)",c1(cc(cc(c1)Cl)Cl)C(C)(C)c1cc(c(c(c1)Cl)OC(=O)O)Cl,C16H12Cl4O3,C16Cl4H10O3,2
+242,"Poly(oxycarbonyloxybis(1,4-(3,5-dichlorophenylene)))",c1(c2c(cc(cc2Cl)OC(=O)O)Cl)cc(cc(c1)Cl)Cl,C13H6Cl4O3,C13Cl4H4O3,2
+243,Poly(2-chlorostyrene),C=Cc1c(cccc1)Cl,C8H7Cl,C8Cl1H5,2
+244,Poly(alpha-methylstyrene),CC(c1ccccc1)C,C9H12,C9H10,2
+245,Poly(phenyl alpha-bromoacrylate),C(=O)(C(C)Br)Oc1ccccc1,C9H9BrO2,Br1C9H7O2,2
+246,Poly(p-divinylbenzene),c1(ccc(cc1)CC)CC,C10H14,C10H12,2
+247,PoIy(N-vinyl phthalimide),C1(=O)c2c(C(=O)N1CC)cccc2,C10H9NO2,C10H7N1O2,2
+248,"Poly(2,6-dichlorostyrene)",CCc1c(cccc1Cl)Cl,C8H8Cl2,C8Cl2H6,2
+249,Poly(chloro-p-xylylene),c1cc(c(cc1C)Cl)C,C8H9Cl,C8Cl1H7,2
+250,Poly(beta-naphthyl methacrylate),C(=O)(C(C)C)Oc1cc2c(cc1)cccc2,C14H14O2,C14H12O2,2
+251,Poly(alpha-naphthyl carbinyl methacrylate),C(=O)(C(Cc1cccc2ccccc12)C)O,C14H14O2,C14H12O2,2
+252,Poly(phenyl methyl silane),[SiH2](C)c1ccccc1,C7H10Si,C7H8Si1,2
+253,Poly(sulfone),Oc1ccc(cc1)C(C)(C)c1ccc(cc1)Oc1ccc(cc1)S(=O)(=O)c1ccccc1,C27H24O4S,C27H22O4S1,2
+254,Poly(2-vinylthiophene),c1(cccs1)CC,C6H8S,C6H6S1,2
+255,"Poly (2,6-diphenyl-1,4-phenylene oxide)",c1(c(cc(cc1c1ccccc1)O)c1ccccc1)C,C19H16O,C19H14O1,2
+256,"Poly[oxy(2,6-diphenyI-1,4-phenylene)]",c1c(c(c(cc1)c1ccccc1)O)c1ccccc1,C18H14O,C18H12O1,2
+257,Poly(alpha-naphthyl methacrylate),C(=O)(C(C)C)Oc1cccc2ccccc12,C14H14O2,C14H12O2,2
+258,Poly(p-phenylene ether-sulphone),c1cc(ccc1)Oc1ccc(cc1)S(=O)=O,C12H10O3S,C12H8O3S1,2
+259,"Poly(oxycarbonyloxy-1,4-phenylenediphenyl-methylene-1,4-phenylene)",c1(c(cccc1)C(c1ccccc1)c1ccccc1)c1ccc(cc1)OC(=O)O,C26H20O3,C26H18O3,2
+260,Poly(styrene sulfide),C(c1ccccc1)CS,C8H10S,C8H8S1,2
+261,Poly(vinyl phenyl sulfide),S(c1ccccc1)CC,C8H10S,C8H8S1,2
+262,Poly(p-xylene),Cc1ccc(cc1)C,C8H10,C8H8,2
+263,Poly(p-xylylene),c1(cccc(c1)Cc1ccccc1)Cc1ccccc1,C20H18,C20H16,2
+264,Poly(2-vinylnaphthalene),c1c(ccc2ccccc12)CC,C12H12,C12H10,2
+265,Poly(vinylnaphthalene),c1(cccc2ccccc12)CC,C12H12,C12H10,2
+266,Poly(N-vinyl carbazole),n1(c2ccccc2c2ccccc12)CC,C14H13N,C14H11N1,2
+267,Naphthalene-formaldehyde rubber,c1c(c2c(cc1)cccc2)CO,C11H10O,C11H8O1,2
+268,Poly(sulfides) (Thiokol),CCS(=S)S=S,C2H6S4,C2H4S4,2

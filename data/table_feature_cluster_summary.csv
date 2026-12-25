@@ -1,0 +1,5 @@
+property,n_features,n_clusters
+dielectric_total,15,7
+refractive_index,15,6
+bandgap_hse06,15,8
+atomization_energy,15,6

@@ -1,0 +1,13 @@
+property,baseline,MAE,R2,n
+dielectric_total,training_mean_baseline,2.66878231334783,-2.977733682193211,54
+dielectric_total,training_median_baseline,1.9554488888888886,-1.2907625296232363,54
+dielectric_total,nearest_composition_baseline,0.9059600000000002,-0.04225827049039799,54
+dielectric_total,best_ML_model_(SVR_Linear),0.8654138279816037,0.131958241964768,54
+refractive_index,training_mean_baseline,0.33049391411324147,-21.355240006204156,212
+refractive_index,training_median_baseline,0.2553589238710284,-12.74910219951166,212
+refractive_index,nearest_composition_baseline,0.2213385651312588,-12.583961216449945,212
+refractive_index,best_ML_model_(KernelRidge_RBF),0.1648339616761916,-4.95754053978123,215
+bandgap_hse06,training_mean_baseline,1.5707047655668995,-2.17533111812159,102
+bandgap_hse06,training_median_baseline,1.5209679528921571,-2.0042235736489094,102
+bandgap_hse06,nearest_composition_baseline,4.675749117480393,-23.413524366275997,102
+bandgap_hse06,best_ML_model_(KernelRidge_RBF),1.7112995515240168,-3.299414457618716,102

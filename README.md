@@ -85,6 +85,36 @@ tests on are included directly in `data/`.
 16. `16_sensitivity_cone_plot.py` -- a 3D cone ("corn"-spike) rendering
     of each property's top-five Sobol total-order sensitivity indices,
     one panel per property.
+17. `17_smiles_capping_audit_and_similarity.py` -- audits every
+    SMILES-to-repeat-unit-composition conversion for a hydrogen
+    end-capping artifact, corrects it, adds a Morgan-fingerprint
+    Tanimoto connectivity-similarity measure alongside the existing
+    composition-cosine measure, and reports external transfer accuracy
+    separately for structurally corroborated versus composition-only
+    matched subsets.
+18. `18_openpoly_bandgap_provenance.py` -- builds a full per-record
+    provenance audit of the external band-gap dataset (reported
+    classification, technique, source reference, and Khazana match for
+    every record).
+19. `19_robustness_statistics_batch.py` -- per-algorithm internal-vs-
+    external transferability, a full rank-correlation and calibration-
+    skill battery, a held-out-corrected per-source bias check,
+    leave-one-major-source-out and source-balanced error, an extended
+    applicability-domain analysis (effective rank, nearest-neighbor
+    distance), external-test-set baselines, and an uncertainty-
+    quantification battery (bootstrapped rank-correlation confidence
+    intervals, an abstention test, split-conformal prediction).
+20. `20_representation_ablation.py` -- compares composition-only
+    (Magpie), Morgan-fingerprint, RDKit 2D-descriptor, and a combined
+    polymer-specific proxy representation under cross-validation on
+    each external test set's own structures.
+21. `21_sensitivity_barchart.py` -- an alternative sensitivity figure:
+    horizontal bar charts of Sobol total-order indices with an
+    uncertainty estimate on each bar, in place of the 3D cone rendering.
+22. `22_nested_cv_check.py` -- a real nested grouped cross-validation
+    check of the fixed-hyperparameter configuration used throughout the
+    rest of the benchmark, for the single best-performing model per
+    property.
 
 `common_protocols.py`, `metrics_full.py`, and `plot_style.py` are shared
 modules used by several of the scripts above (the model zoo and
